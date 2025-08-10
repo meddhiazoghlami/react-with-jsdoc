@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+      "jsx": "react-jsx",      
+      "checkJs": true, 
+      "allowJs": true,
+      "types": ["react", "react-dom"] 
+    },
+    "include": ["src"]         // include your source folder
+  }
